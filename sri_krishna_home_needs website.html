@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sri Krishna Home Needs – Wyra, Khammam | Furniture & Home Goods</title>
+<meta name="description" content="Sri Krishna Home Needs – Wyra's most trusted furniture & home goods store for 28 years. Opposite SBI, Main Road, Wyra, Khammam. Call +91 83747 40854.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Tiro+Telugu&family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --saffron: #E8611A;
+    --gold: #C9982A;
+    --cream: #FDF6EC;
+    --deep: #1A120B;
+    --warm-brown: #6B3F1E;
+    --light-gold: #F5E6C0;
+    --text-muted: #8A6A4A;
+    --green: #25D366;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--cream); color: var(--deep); font-family: 'Josefin Sans', sans-serif; overflow-x: hidden; }
+
+  /* ── STICKY NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(26,18,11,0.97); backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(201,152,42,0.2);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0.75rem 2rem; transition: padding 0.3s;
+  }
+  nav.scrolled { padding: 0.5rem 2rem; }
+  .nav-brand { display: flex; align-items: center; gap: 0.7rem; text-decoration: none; }
+  .nav-om { font-size: 1.4rem; color: var(--gold); }
+  .nav-title { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--cream); line-height: 1.1; }
+  .nav-title small { display: block; font-size: 0.6rem; letter-spacing: 0.15em; color: var(--gold); font-family: 'Josefin Sans', sans-serif; text-transform: uppercase; }
+  .nav-links { display: flex; gap: 1.8rem; align-items: center; }
+  .nav-links a { color: var(--text-muted); text-decoration: none; font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-call { background: var(--saffron) !important; color: white !important; padding: 0.45rem 1.1rem; border-radius: 2px; font-weight: 600 !important; }
+  .nav-call:hover { background: #cf5515 !important; }
+  @media (max-width: 768px) { .nav-links { display: none; } }
+
+  /* ── HERO ── */
+  .hero {
+    position: relative; min-height: 100vh;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    background: var(--deep); overflow: hidden; padding: 7rem 2rem 4rem;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse at 20% 50%, rgba(232,97,26,0.18) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 30%, rgba(201,152,42,0.15) 0%, transparent 55%),
+      radial-gradient(ellipse at 50% 80%, rgba(212,82,110,0.10) 0%, transparent 50%);
+  }
+  .mandala {
+    position: absolute; width: 600px; height: 600px;
+    top: 50%; left: 50%; transform: translate(-50%, -50%);
+    opacity: 0.06; animation: slowspin 60s linear infinite;
+  }
+  @keyframes slowspin { to { transform: translate(-50%,-50%) rotate(360deg); } }
+  .hero-inner { position: relative; text-align: center; animation: fadeUp 1s ease both; }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .om-symbol { font-size: 3.2rem; color: var(--gold); display: block; margin-bottom: 0.6rem; animation: fadeUp 1s 0.1s ease both; filter: drop-shadow(0 0 12px rgba(201,152,42,0.5)); }
+  .telugu-name { font-family: 'Tiro Telugu', serif; font-size: clamp(1.6rem, 3.5vw, 2.4rem); color: var(--light-gold); letter-spacing: 0.04em; display: block; margin-bottom: 0.3rem; animation: fadeUp 1s 0.2s ease both; }
+  .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.8rem, 7vw, 5.5rem); font-weight: 900; color: var(--cream); line-height: 1.05; letter-spacing: -0.01em; animation: fadeUp 1s 0.3s ease both; }
+  .hero h1 span { color: var(--saffron); }
+  .hero-sub { margin-top: 1rem; font-size: 1rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); animation: fadeUp 1s 0.5s ease both; }
+  .hero-tagline { margin-top: 0.5rem; font-size: 0.88rem; color: var(--text-muted); animation: fadeUp 1s 0.55s ease both; letter-spacing: 0.05em; }
+  .divider-ornament { display: flex; align-items: center; gap: 1rem; justify-content: center; margin: 1.6rem 0; animation: fadeUp 1s 0.6s ease both; }
+  .divider-ornament .line { width: 80px; height: 1px; background: var(--gold); opacity: 0.5; }
+  .divider-ornament .dot { width: 6px; height: 6px; background: var(--saffron); border-radius: 50%; }
+  .hero-cta { display: inline-flex; gap: 1rem; flex-wrap: wrap; justify-content: center; animation: fadeUp 1s 0.7s ease both; }
+  .btn { display: inline-block; padding: 0.85rem 2rem; border-radius: 2px; font-family: 'Josefin Sans', sans-serif; font-size: 0.82rem; letter-spacing: 0.2em; text-transform: uppercase; text-decoration: none; font-weight: 600; cursor: pointer; transition: all 0.25s; }
+  .btn-primary { background: var(--saffron); color: white; border: 2px solid var(--saffron); }
+  .btn-primary:hover { background: #cf5515; border-color: #cf5515; transform: translateY(-2px); box-shadow: 0 6px 20px rgba(232,97,26,0.35); }
+  .btn-outline { background: transparent; color: var(--gold); border: 2px solid var(--gold); }
+  .btn-outline:hover { background: var(--gold); color: var(--deep); transform: translateY(-2px); }
+  .btn-whatsapp { background: var(--green); color: white; border: 2px solid var(--green); }
+  .btn-whatsapp:hover { background: #1daf54; border-color: #1daf54; transform: translateY(-2px); }
+  .rating-badge { margin-top: 2.2rem; display: inline-flex; align-items: center; gap: 0.7rem; background: rgba(255,255,255,0.06); border: 1px solid rgba(201,152,42,0.3); border-radius: 40px; padding: 0.5rem 1.2rem; animation: fadeUp 1s 0.9s ease both; }
+  .stars { color: var(--gold); font-size: 1rem; letter-spacing: 2px; }
+  .rating-num { color: var(--cream); font-size: 1.1rem; font-weight: 600; }
+  .rating-count { color: var(--text-muted); font-size: 0.8rem; }
+
+  /* ── TICKER ── */
+  .ticker-wrap { background: var(--saffron); overflow: hidden; padding: 0.7rem 0; white-space: nowrap; }
+  .ticker-inner { display: inline-block; animation: ticker 30s linear infinite; }
+  .ticker-inner span { display: inline-block; color: white; font-size: 0.8rem; letter-spacing: 0.15em; text-transform: uppercase; font-weight: 600; padding: 0 2.5rem; }
+  .ticker-inner span::before { content: '✦ '; color: rgba(255,255,255,0.55); }
+  @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  /* ── STATS BAR ── */
+  .stats-bar { background: var(--deep); padding: 2.5rem 2rem; display: flex; justify-content: center; flex-wrap: wrap; }
+  .stat-item { text-align: center; padding: 1rem 3rem; border-right: 1px solid rgba(201,152,42,0.15); }
+  .stat-item:last-child { border-right: none; }
+  .stat-num { font-family: 'Playfair Display', serif; font-size: 2.8rem; font-weight: 900; color: var(--saffron); line-height: 1; display: block; }
+  .stat-label { font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-muted); margin-top: 0.3rem; }
+  @media (max-width: 600px) { .stat-item { padding: 1rem 1.5rem; border-right: none; border-bottom: 1px solid rgba(201,152,42,0.1); } .stat-item:last-child { border-bottom: none; } }
+
+  /* ── SHARED SECTION ── */
+  section { padding: 5rem 2rem; }
+  .section-label { font-size: 0.72rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--saffron); font-weight: 600; margin-bottom: 0.5rem; }
+  .section-title { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; color: var(--deep); line-height: 1.2; margin-bottom: 1rem; }
+  .section-title em { font-style: italic; color: var(--saffron); }
+
+  /* ── ABOUT ── */
+  .about { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+  @media (max-width: 768px) { .about { grid-template-columns: 1fr; gap: 2rem; } }
+  .about-card { background: var(--deep); border-radius: 6px; padding: 3rem 2.5rem; position: relative; overflow: hidden; }
+  .about-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--saffron), var(--gold)); }
+  .about-card-title { font-family: 'Playfair Display', serif; font-size: 1.9rem; color: var(--cream); margin-bottom: 0.4rem; }
+  .about-card-sub { font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.5rem; }
+  .about-card-detail { display: flex; flex-direction: column; gap: 0.85rem; }
+  .detail-row { display: flex; gap: 0.8rem; align-items: flex-start; color: var(--light-gold); font-size: 0.9rem; line-height: 1.5; }
+  .detail-row .ico { color: var(--saffron); flex-shrink: 0; margin-top: 2px; }
+  .about-text p { color: var(--warm-brown); line-height: 1.9; margin-bottom: 1rem; font-size: 0.97rem; }
+  .proprietor-tag { display: inline-flex; align-items: center; gap: 0.6rem; background: var(--light-gold); padding: 0.7rem 1.2rem; border-radius: 2px; margin-top: 0.5rem; font-size: 0.85rem; }
+  .proprietor-tag strong { color: var(--warm-brown); }
+  .accent-block { position: absolute; bottom: -20px; right: -20px; width: 100px; height: 100px; border: 2px solid var(--gold); opacity: 0.15; border-radius: 2px; }
+
+  /* ── PRODUCTS ── */
+  .products-section { background: var(--deep); }
+  .products-section .section-title { color: var(--cream); }
+  .products-section .section-label { color: var(--gold); }
+  .products-header { max-width: 1100px; margin: 0 auto 3rem; }
+  .products-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1.5rem; }
+  .product-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(201,152,42,0.15); border-radius: 6px; padding: 2rem 1.5rem; transition: all 0.3s; position: relative; overflow: hidden; }
+  .product-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--saffron), var(--gold)); transform: scaleX(0); transform-origin: left; transition: transform 0.3s; }
+  .product-card:hover { background: rgba(255,255,255,0.09); border-color: rgba(201,152,42,0.4); transform: translateY(-5px); box-shadow: 0 14px 32px rgba(0,0,0,0.3); }
+  .product-card:hover::after { transform: scaleX(1); }
+  .product-icon { font-size: 2.4rem; margin-bottom: 1rem; display: block; }
+  .product-card h3 { font-family: 'Playfair Display', serif; font-size: 1.2rem; color: var(--cream); margin-bottom: 0.4rem; }
+  .product-card p { font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; }
+  .product-tag { display: inline-block; background: rgba(232,97,26,0.22); color: var(--saffron); font-size: 0.62rem; padding: 0.15rem 0.55rem; border-radius: 2px; margin-top: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase; }
+
+  /* ── WHY US ── */
+  .why-grid { max-width: 1100px; margin: 2rem auto 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 2rem; }
+  .why-card { text-align: center; padding: 2rem 1rem; border-radius: 6px; transition: background 0.3s; }
+  .why-card:hover { background: var(--light-gold); }
+  .why-num { font-family: 'Playfair Display', serif; font-size: 3.5rem; font-weight: 900; color: var(--saffron); opacity: 0.25; line-height: 1; }
+  .why-card h3 { font-family: 'Playfair Display', serif; font-size: 1.15rem; margin: 0.3rem 0 0.5rem; color: var(--deep); }
+  .why-card p { font-size: 0.85rem; color: var(--warm-brown); line-height: 1.7; }
+
+  /* ── REVIEWS ── */
+  .reviews-section { background: var(--light-gold); }
+  .reviews-grid { max-width: 1100px; margin: 2.5rem auto 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+  .review-card { background: var(--cream); border-radius: 6px; padding: 1.8rem; position: relative; transition: transform 0.2s, box-shadow 0.2s; }
+  .review-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(107,63,30,0.12); }
+  .review-card::before { content: '"'; font-family: 'Playfair Display', serif; font-size: 5rem; color: var(--saffron); opacity: 0.15; position: absolute; top: 0.5rem; left: 1rem; line-height: 1; }
+  .review-stars { color: var(--gold); font-size: 0.9rem; margin-bottom: 0.6rem; }
+  .review-text { font-size: 0.93rem; color: var(--warm-brown); line-height: 1.7; margin-bottom: 1rem; }
+  .review-author { font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); font-weight: 600; }
+  .review-badge { display: inline-block; background: var(--saffron); color: white; font-size: 0.65rem; padding: 0.15rem 0.5rem; border-radius: 20px; margin-left: 0.4rem; }
+  .google-rating-big { max-width: 1100px; margin: 2rem auto 0; background: var(--cream); border-radius: 6px; padding: 1.5rem 2rem; display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; border: 1px solid rgba(201,152,42,0.3); }
+  .grating-num { font-family: 'Playfair Display', serif; font-size: 3rem; font-weight: 900; color: var(--deep); line-height: 1; }
+  .grating-stars { color: var(--gold); font-size: 1.4rem; display: block; }
+  .grating-count { font-size: 0.82rem; color: var(--text-muted); }
+
+  /* ── CONTACT ── */
+  .contact-section { background: var(--deep); }
+  .contact-grid { max-width: 1100px; margin: 2.5rem auto 0; display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem; align-items: start; }
+  @media (max-width: 768px) { .contact-grid { grid-template-columns: 1fr; } }
+  .contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
+  .contact-item { display: flex; gap: 1rem; align-items: flex-start; }
+  .contact-item .ico { font-size: 1.3rem; color: var(--saffron); flex-shrink: 0; margin-top: 2px; }
+  .contact-item h4 { font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.2rem; }
+  .contact-item p { color: var(--light-gold); font-size: 0.92rem; line-height: 1.6; }
+  .contact-item a { color: var(--light-gold); text-decoration: none; }
+  .contact-item a:hover { color: var(--saffron); }
+  .hours-grid { display: grid; grid-template-columns: auto 1fr; gap: 0.3rem 1.5rem; color: var(--light-gold); font-size: 0.88rem; }
+  .hours-day { color: var(--text-muted); }
+  .map-frame { border-radius: 6px; overflow: hidden; border: 1px solid rgba(201,152,42,0.2); box-shadow: 0 8px 30px rgba(0,0,0,0.3); }
+  .map-frame iframe { width: 100%; height: 380px; border: none; filter: sepia(0.2) contrast(1.05); }
+
+  /* ── FOOTER ── */
+  footer { background: #110C07; color: var(--text-muted); text-align: center; padding: 2.5rem 1rem; font-size: 0.8rem; letter-spacing: 0.05em; line-height: 2; }
+  footer strong { color: var(--gold); }
+  .footer-om { font-size: 2rem; display: block; margin-bottom: 0.5rem; opacity: 0.4; }
+  .footer-links { display: flex; gap: 1.5rem; justify-content: center; margin-bottom: 1rem; flex-wrap: wrap; }
+  .footer-links a { color: var(--text-muted); text-decoration: none; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; transition: color 0.2s; }
+  .footer-links a:hover { color: var(--gold); }
+
+  /* ── WHATSAPP FLOAT ── */
+  .whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 999; background: var(--green); color: white; border-radius: 50%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; font-size: 1.9rem; box-shadow: 0 4px 20px rgba(37,211,102,0.45); text-decoration: none; transition: transform 0.2s; animation: pulse-wa 2.5s infinite; }
+  .whatsapp-float:hover { transform: scale(1.1); }
+  @keyframes pulse-wa { 0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.45); } 50% { box-shadow: 0 4px 28px rgba(37,211,102,0.7), 0 0 0 8px rgba(37,211,102,0.1); } }
+
+  /* ── SCROLL TOP ── */
+  .scroll-top { position: fixed; bottom: 2rem; left: 2rem; z-index: 999; background: var(--deep); color: var(--gold); border: 1px solid rgba(201,152,42,0.3); border-radius: 50%; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; cursor: pointer; opacity: 0; pointer-events: none; transform: translateY(10px); transition: all 0.3s; text-decoration: none; font-size: 1.1rem; }
+  .scroll-top.show { opacity: 1; pointer-events: auto; transform: none; }
+  .scroll-top:hover { background: var(--saffron); color: white; border-color: var(--saffron); }
+
+  /* ── REVEAL ── */
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s, transform 0.7s; }
+  .reveal.visible { opacity: 1; transform: none; }
+</style>
+</head>
+<body>
+
+<!-- ═══ STICKY NAV ═══ -->
+<nav id="navbar">
+  <a href="#hero" class="nav-brand">
+    <span class="nav-om">ॐ</span>
+    <span class="nav-title">Sri Krishna Home Needs<small>Wyra · Khammam · Est. 1997</small></span>
+  </a>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+    <a href="tel:+918374740854" class="nav-call">📞 Call Now</a>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <svg class="mandala" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="200" cy="200" r="190" stroke="#C9982A" stroke-width="0.5"/>
+    <circle cx="200" cy="200" r="160" stroke="#E8611A" stroke-width="0.5"/>
+    <circle cx="200" cy="200" r="130" stroke="#C9982A" stroke-width="0.5"/>
+    <circle cx="200" cy="200" r="100" stroke="#E8611A" stroke-width="0.5"/>
+    <circle cx="200" cy="200" r="70"  stroke="#C9982A" stroke-width="0.5"/>
+    <g stroke="#C9982A" stroke-width="0.5" fill="none">
+      <ellipse cx="200" cy="40" rx="10" ry="25" transform="rotate(0 200 200)"/>
+      <ellipse cx="200" cy="40" rx="10" ry="25" transform="rotate(45 200 200)"/>
+      <ellipse cx="200" cy="40" rx="10" ry="25" transform="rotate(90 200 200)"/>
+      <ellipse cx="200" cy="40" rx="10" ry="25" transform="rotate(135 200 200)"/>
+      <ellipse cx="200" cy="40" rx="10" ry="25" transform="rotate(180 200 200)"/>
+      <ellipse cx="200" cy="40" rx="10" ry="25" transform="rotate(225 200 200)"/>
+      <ellipse cx="200" cy="40" rx="10" ry="25" transform="rotate(270 200 200)"/>
+      <ellipse cx="200" cy="40" rx="10" ry="25" transform="rotate(315 200 200)"/>
+    </g>
+    <g stroke="#E8611A" stroke-width="0.5" fill="none">
+      <ellipse cx="200" cy="70" rx="8" ry="20" transform="rotate(22.5 200 200)"/>
+      <ellipse cx="200" cy="70" rx="8" ry="20" transform="rotate(67.5 200 200)"/>
+      <ellipse cx="200" cy="70" rx="8" ry="20" transform="rotate(112.5 200 200)"/>
+      <ellipse cx="200" cy="70" rx="8" ry="20" transform="rotate(157.5 200 200)"/>
+      <ellipse cx="200" cy="70" rx="8" ry="20" transform="rotate(202.5 200 200)"/>
+      <ellipse cx="200" cy="70" rx="8" ry="20" transform="rotate(247.5 200 200)"/>
+      <ellipse cx="200" cy="70" rx="8" ry="20" transform="rotate(292.5 200 200)"/>
+      <ellipse cx="200" cy="70" rx="8" ry="20" transform="rotate(337.5 200 200)"/>
+    </g>
+  </svg>
+  <div class="hero-inner">
+    <span class="om-symbol">ॐ</span>
+    <span class="telugu-name">శ్రీ కృష్ణ హోమ్ నీడ్స్ &amp; జనరల్ స్టోర్స్</span>
+    <h1>Sri Krishna<br><span>Home Needs</span></h1>
+    <p class="hero-sub">Wyra · Khammam · Telangana</p>
+    <p class="hero-tagline">Wyra's Most Trusted Home &amp; Furniture Store — Serving Families Since 1997</p>
+    <div class="divider-ornament">
+      <div class="line"></div>
+      <div class="dot"></div>
+      <div class="dot" style="background:var(--gold)"></div>
+      <div class="dot"></div>
+      <div class="line"></div>
+    </div>
+    <div class="hero-cta">
+      <a href="tel:+918374740854" class="btn btn-primary">📞 Call Us Now</a>
+      <a href="https://wa.me/918374740854" target="_blank" class="btn btn-whatsapp">💬 WhatsApp</a>
+      <a href="https://www.google.com/maps/place/Sri+Krishna+Home+Needs/@17.1949522,80.3578834,16.75z" target="_blank" class="btn btn-outline">📍 Get Directions</a>
+    </div>
+    <div class="rating-badge">
+      <span class="stars">★★★★★</span>
+      <span class="rating-num">5.0</span>
+      <span class="rating-count">/ 5 &nbsp;·&nbsp; 14 Google Reviews</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TICKER ═══ -->
+<div class="ticker-wrap">
+  <div class="ticker-inner">
+    <span>Furniture</span><span>Steel Almirahs · బీరువాలు</span><span>Bed Frames</span><span>Mattresses</span><span>Coolers &amp; Fans</span><span>Dressing Tables</span><span>Dining Sets</span><span>Sofas</span><span>Chairs</span><span>Home Décor</span><span>Kitchen Storage</span><span>28 Years of Trust</span>
+    <span>Furniture</span><span>Steel Almirahs · బీరువాలు</span><span>Bed Frames</span><span>Mattresses</span><span>Coolers &amp; Fans</span><span>Dressing Tables</span><span>Dining Sets</span><span>Sofas</span><span>Chairs</span><span>Home Décor</span><span>Kitchen Storage</span><span>28 Years of Trust</span>
+  </div>
+</div>
+
+<!-- ═══ STATS BAR ═══ -->
+<div class="stats-bar">
+  <div class="stat-item"><span class="stat-num" data-count="28">28+</span><span class="stat-label">Years in Business</span></div>
+  <div class="stat-item"><span class="stat-num" data-count="5000">5000+</span><span class="stat-label">Happy Families</span></div>
+  <div class="stat-item"><span class="stat-num" data-count="9">9+</span><span class="stat-label">Product Categories</span></div>
+  <div class="stat-item"><span class="stat-num" data-count="5">5 ★</span><span class="stat-label">Google Rating</span></div>
+</div>
+
+<!-- ═══ ABOUT ═══ -->
+<section id="about">
+  <div class="about reveal">
+    <div>
+      <div class="about-card">
+        <p class="about-card-sub">Proprietor</p>
+        <h2 class="about-card-title">Mittapalli<br>Vinod Kumar</h2>
+        <div class="about-card-detail">
+          <div class="detail-row"><span class="ico">👨‍👦</span><span>S/o Mittapalli Pullarao</span></div>
+          <div class="detail-row"><span class="ico">📍</span><span>Opposite SBI, Main Road, Wyra, Khammam – 507165</span></div>
+          <div class="detail-row"><span class="ico">📞</span><span><a href="tel:+918374740854" style="color:var(--gold);text-decoration:none;">+91 83747 40854</a></span></div>
+          <div class="detail-row"><span class="ico">💬</span><span><a href="https://wa.me/918374740854" style="color:var(--gold);text-decoration:none;">Chat on WhatsApp</a></span></div>
+          <div class="detail-row"><span class="ico">⏰</span><span>Mon – Sun: 8:00 AM – 9:30 PM</span></div>
+          <div class="detail-row"><span class="ico">🧾</span><span style="color:var(--text-muted); font-size:0.82rem;">GSTIN: 36AMZPM6775D2Z9</span></div>
+        </div>
+        <div class="accent-block"></div>
+      </div>
+    </div>
+    <div class="about-text">
+      <p class="section-label">About Us</p>
+      <h2 class="section-title">Your Trusted <em>Home Partner</em></h2>
+      <p>Sri Krishna Home Needs has been serving the families of Wyra and surrounding areas for over <strong>28 years</strong> with a wide range of quality home goods and furniture. Founded by <strong>Mittapalli Pullarao</strong> and today run with the same warmth by his son <strong>Mittapalli Vinod Kumar</strong> — a family business built on trust.</p>
+      <p>From living room sofas to bedroom furniture, steel almirahs (బీరువాలు) for safely keeping your clothes and valuables, coolers, dressing tables and mattresses — we carry the latest models at prices every family in Khammam can afford.</p>
+      <p>Walk into our store opposite SBI on Wyra Main Road and experience service that truly feels like family.</p>
+      <div class="proprietor-tag">
+        <span>🏪</span>
+        <span><strong>Serving Wyra Since 1997</strong> · 28 Years of Trust</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PRODUCTS ═══ -->
+<section class="products-section" id="products">
+  <div class="products-header reveal">
+    <p class="section-label">What We Offer</p>
+    <h2 class="section-title" style="color:var(--cream)">Our <em>Collections</em></h2>
+  </div>
+  <div class="products-grid reveal">
+    <div class="product-card">
+      <span class="product-icon">🛋️</span>
+      <h3>Living Room Furniture</h3>
+      <p>Sofas, coffee tables, TV units, and display cabinets in the latest designs.</p>
+      <span class="product-tag">Best Seller</span>
+    </div>
+    <div class="product-card">
+      <span class="product-icon">🛏️</span>
+      <h3>Bed Frames &amp; Mattresses</h3>
+      <p>Sturdy wooden &amp; metal bed frames, and comfortable mattresses for a perfect night's rest.</p>
+      <span class="product-tag">Top Pick</span>
+    </div>
+    <div class="product-card">
+      <span class="product-icon">🗄️</span>
+      <h3>Steel Almirahs · బీరువాలు</h3>
+      <p>Heavy-duty steel almirahs to safely store your clothes, jewellery, and valuables. Multiple sizes available.</p>
+      <span class="product-tag">Popular</span>
+    </div>
+    <div class="product-card">
+      <span class="product-icon">🪞</span>
+      <h3>Dressing Tables</h3>
+      <p>Elegant dressing tables with mirrors in modern and classic designs for every bedroom.</p>
+    </div>
+    <div class="product-card">
+      <span class="product-icon">❄️</span>
+      <h3>Coolers &amp; Fans</h3>
+      <p>Air coolers and fans to keep your home comfortable through the seasons.</p>
+    </div>
+    <div class="product-card">
+      <span class="product-icon">🍽️</span>
+      <h3>Dining Furniture</h3>
+      <p>Dining tables and chair sets for every family size and occasion.</p>
+    </div>
+    <div class="product-card">
+      <span class="product-icon">🪑</span>
+      <h3>Chairs &amp; Seating</h3>
+      <p>Office chairs, plastic chairs, recliners, and traditional wooden seating — all brands available.</p>
+    </div>
+    <div class="product-card">
+      <span class="product-icon">🏺</span>
+      <h3>Home Décor</h3>
+      <p>Curtains, rugs, decorative items, and accessories to make your home feel complete.</p>
+    </div>
+    <div class="product-card">
+      <span class="product-icon">🧺</span>
+      <h3>Kitchen &amp; Storage</h3>
+      <p>Kitchen racks, storage boxes, organisers, and everyday utility items for every home.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHY US ═══ -->
+<section>
+  <div style="max-width:1100px; margin:0 auto; text-align:center;" class="reveal">
+    <p class="section-label">Why Choose Us</p>
+    <h2 class="section-title">Trusted by <em>Families</em> Across Wyra</h2>
+  </div>
+  <div class="why-grid reveal">
+    <div class="why-card">
+      <div class="why-num">28</div>
+      <h3>Years of Trust</h3>
+      <p>Proudly serving Wyra families since 1997 — a legacy built on quality and honesty.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-num">01</div>
+      <h3>Latest Models</h3>
+      <p>Always stocked with the newest furniture designs and trending home goods.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-num">02</div>
+      <h3>Affordable Prices</h3>
+      <p>Quality products at prices designed for every budget and every family.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-num">03</div>
+      <h3>Family Service</h3>
+      <p>A family-run store with personal attention — we treat every customer like our own.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ REVIEWS ═══ -->
+<section class="reviews-section" id="reviews">
+  <div style="max-width:1100px; margin:0 auto;" class="reveal">
+    <p class="section-label">Customer Reviews</p>
+    <h2 class="section-title">What Our <em>Customers Say</em></h2>
+  </div>
+  <div class="reviews-grid reveal">
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">Excellent furniture range at very affordable prices. Very happy with my purchase from Sri Krishna Home Needs!</p>
+      <p class="review-author">Trinath Vajinepalli <span class="review-badge">Local Guide</span></p>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">All are latest model furniture with reasonable prices. Great selection and very helpful staff.</p>
+      <p class="review-author">Badri Nath <span class="review-badge">Local Guide</span></p>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">Good service and reasonable prices. I found everything I needed for my home in one place. Highly recommend!</p>
+      <p class="review-author">Gnapthee</p>
+    </div>
+  </div>
+  <div class="google-rating-big reveal">
+    <span style="font-size:1.8rem;">🌐</span>
+    <div>
+      <span class="grating-num">5.0</span>
+      <span class="grating-stars">★★★★★</span>
+      <span class="grating-count">14 reviews on Google Maps</span>
+    </div>
+    <div style="flex:1; text-align:right;">
+      <a href="https://www.google.com/maps/place/Sri+Krishna+Home+Needs/@17.1949522,80.3578834,16.75z" target="_blank" class="btn btn-primary">⭐ Read All Reviews</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section class="contact-section" id="contact">
+  <div style="max-width:1100px; margin:0 auto;" class="reveal">
+    <p class="section-label" style="color:var(--gold)">Find Us</p>
+    <h2 class="section-title" style="color:var(--cream)">Visit Our <em>Store</em></h2>
+  </div>
+  <div class="contact-grid reveal">
+    <div class="contact-info">
+      <div class="contact-item">
+        <span class="ico">📍</span>
+        <div>
+          <h4>Address</h4>
+          <p>Opposite SBI, Main Road,<br>Wyra, Khammam District,<br>Telangana – 507165</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="ico">📞</span>
+        <div><h4>Phone</h4><p><a href="tel:+918374740854">+91 83747 40854</a></p></div>
+      </div>
+      <div class="contact-item">
+        <span class="ico">💬</span>
+        <div><h4>WhatsApp</h4><p><a href="https://wa.me/918374740854" target="_blank">Chat on WhatsApp</a></p></div>
+      </div>
+      <div class="contact-item">
+        <span class="ico">⏰</span>
+        <div>
+          <h4>Store Hours</h4>
+          <div class="hours-grid">
+            <span class="hours-day">Mon – Sun</span><span>8:00 AM – 9:30 PM</span>
+          </div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="ico">🧾</span>
+        <div><h4>GSTIN</h4><p>36AMZPM6775D2Z9</p></div>
+      </div>
+      <div class="contact-item">
+        <span class="ico">🚚</span>
+        <div><h4>Delivery</h4><p>Home delivery available.<br>Call or WhatsApp for details.</p></div>
+      </div>
+      <div style="display:flex; gap:0.8rem; flex-wrap:wrap; margin-top:0.5rem;">
+        <a href="tel:+918374740854" class="btn btn-primary">📞 Call Now</a>
+        <a href="https://wa.me/918374740854" target="_blank" class="btn btn-whatsapp">💬 WhatsApp</a>
+      </div>
+    </div>
+    <div class="map-frame">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3826.9196!2d80.35949!3d17.19429!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a344ed14ee57065%3A0x15dfd421174fbbde!2sSri%20Krishna%20Home%20Needs!5e0!3m2!1sen!2sin!4v1"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Sri Krishna Home Needs Location Map">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <span class="footer-om">ॐ</span>
+  <div class="footer-links">
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+    <a href="tel:+918374740854">Call Us</a>
+  </div>
+  <strong>Sri Krishna Home Needs &amp; General Stores</strong> · శ్రీ కృష్ణ హోమ్ నీడ్స్<br>
+  Proprietor: <strong>Mittapalli Vinod Kumar</strong> · S/o Mittapalli Pullarao<br>
+  Opposite SBI, Main Road, Wyra, Khammam, Telangana 507165<br>
+  <a href="tel:+918374740854" style="color:var(--gold); text-decoration:none;">+91 83747 40854</a>
+  &nbsp;·&nbsp; GSTIN: <strong>36AMZPM6775D2Z9</strong>
+  <br><br>
+  <span style="opacity:0.4; font-size:0.72rem;">© 2025 Sri Krishna Home Needs. All rights reserved.</span>
+</footer>
+
+<!-- ═══ FLOATING BUTTONS ═══ -->
+<a href="https://wa.me/918374740854" target="_blank" class="whatsapp-float" title="Chat on WhatsApp">💬</a>
+<a href="#hero" class="scroll-top" id="scrollTop">↑</a>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const revealObs = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+        revealObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => revealObs.observe(el));
+
+  // Sticky nav + scroll-top button
+  const navbar = document.getElementById('navbar');
+  const scrollTopBtn = document.getElementById('scrollTop');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+    scrollTopBtn.classList.toggle('show', window.scrollY > 400);
+  });
+
+  // Counter animation
+  function animateCount(el) {
+    const target = parseInt(el.dataset.count);
+    const suffix = el.dataset.count == '5' ? ' ★' : '+';
+    const duration = 1800;
+    const step = target / (duration / 16);
+    let current = 0;
+    const timer = setInterval(() => {
+      current = Math.min(current + step, target);
+      el.textContent = (target >= 1000 ? Math.floor(current).toLocaleString() : Math.floor(current)) + suffix;
+      if (current >= target) clearInterval(timer);
+    }, 16);
+  }
+  const statsObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.querySelectorAll('[data-count]').forEach(animateCount);
+        statsObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.4 });
+  document.querySelectorAll('.stats-bar').forEach(el => statsObs.observe(el));
+</script>
+</body>
+</html>
